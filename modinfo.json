@@ -1,0 +1,12 @@
+{
+  "type": "code",
+  "modid": "prosperemptyhandfix",
+  "name": "Empty Hand Crash Fix",
+  "authors": [ "ProsperCraft" ],
+  "description": "Stops the game from crashing when you put your last metal tool or tool head on a pile beside water.",
+  "version": "1.0.0",
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": false,
+  "dependencies": { "game": "1.22.7", "survival": "*" }
+}
