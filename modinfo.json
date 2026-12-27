@@ -3,10 +3,10 @@
   "modid": "prosperemptyhandfix",
   "name": "Empty Hand Crash Fix",
   "authors": [ "ProsperCraft" ],
-  "description": "Stops the game from crashing when you put your last metal tool or tool head on a pile beside water.",
-  "version": "1.0.0",
+  "description": "Stops the game from crashing when you put your last metal tool on a pile beside water, or, with A Culinary Artillery, click a meal with an item that cannot season it.",
+  "version": "1.1.0",
   "side": "Universal",
   "requiredOnClient": true,
   "requiredOnServer": false,
-  "dependencies": { "game": "1.22.7", "survival": "*" }
+  "dependencies": { "game": "1.22.8", "survival": "*" }
 }
